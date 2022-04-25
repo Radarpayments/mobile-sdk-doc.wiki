@@ -1,1 +1,1 @@
-Welcome to the mobile-sdk-doc wiki!
+![payment_sdk_modules](./images/payment_sdk_modules.png)
