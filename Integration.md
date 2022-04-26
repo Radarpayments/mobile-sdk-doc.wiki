@@ -13,7 +13,7 @@ To install using carthage in Cartfile, add the line `github "Runet-Business-Syst
 
 After integrating the Cardkit, you should integrate the [3DS2_SDK](Tutorial3DS2.md)
 
-### 1. Project Setup
+## 1. Project Setup
 
 1.1 Create a project
 
@@ -67,7 +67,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 </div>
   <div align="center"> Image 1.4. Work result </div>
 
-### 2. CardKit.framework integration
+## 2. CardKit.framework integration
 
 You can integrate CardKit.framework in 3 ways.
 
@@ -110,7 +110,7 @@ import CardKit
 ...
 ```
 
-### 3. Using SDK
+## 3. Using SDK
 
 3.1 Implement cardKitViewController function
 
