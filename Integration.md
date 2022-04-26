@@ -1,4 +1,4 @@
-## IOS
+# IOS
 
 The project setup is described below. Framework can be installed manually or via cocoapods or carthage.
 
@@ -223,4 +223,4 @@ extension ViewController: CardKDelegate {
   </div>
 </div>
 
-## Android
+# Android
