@@ -1,8 +1,6 @@
 # Integration
 ## Integration IOS
 
-# CardKit SDK tutorial
-
 The project setup is described below. Framework can be installed manually or via cocoapods or carthage.
 
 To install using cocoapods in Podfile, add the line <br/>
