@@ -94,12 +94,12 @@ You can integrate CardKit.framework in 3 ways.
 
 2.3.1 Import framework in the ViewController.swift file
 
-### 2.2 Carthage
+2.2 Carthage
 
 2.2.1 Create Cartfile <br>
 2.2.2 Add the line `github" Runet-Business-Systems / CardKit " to the file`
 
-### 2.3 Pod
+2.3 Pod
 
 2.3.1 Initialize Pod <br>
 2.3.2 Add the line `pod 'CardKit' to the Podfile, :git => 'https://github.com/Runet-Business-Systems/ios-sdk.git'`
