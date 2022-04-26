@@ -224,4 +224,4 @@ extension ViewController: CardKDelegate {
   </div>
 </div>
 
-## Integration Android
+## Android
