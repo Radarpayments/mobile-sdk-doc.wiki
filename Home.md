@@ -4,7 +4,7 @@
 
 ## SDK Core
 
-**Uses if you need only a token with data passed as parameters.**
+**Use if you need only a token with data passed as parameters.**
 
 * Token generation (Payment string Processor, RSA Cipher)
 * Validators (Order Number, Card Number, Card Holder, Card Expiry, Card BindingId, PubKey)
@@ -24,10 +24,10 @@
 
 **Uses if you need whole cycle of payment**
 
-* Performs a full payment cycle using data from the payment gateway api
+* Performs a full payment cycle using data from the payment gateway API
 
-## SDK TheeDS
+## SDK ThreeDS
 
-**Uses if you need a accept 3ds transaction**
+**Use if you need to accept 3DS transactions**
 
-* 3ds v2 support
+* 3DS v.2 support
