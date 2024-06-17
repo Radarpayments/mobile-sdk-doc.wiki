@@ -4,7 +4,7 @@
 
 ## SDK Core
 
-**Use if you need only a token with data passed as parameters.**
+**Use if you need only a token with data passed as parameters**
 
 * Token generation (Payment string Processor, RSA Cipher)
 * Validators (Order Number, Card Number, Card Holder, Card Expiry, Card BindingId, PubKey)
