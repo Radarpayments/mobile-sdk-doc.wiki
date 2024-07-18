@@ -10,16 +10,6 @@
 * Validators (Order Number, Card Number, Card Holder, Card Expiry, Card BindingId, PubKey)
 * Models (CardInfo, CardParams, ExpiryDate, Key, ParamField, BindingParams)
 
-## SDK Forms
-
-**Use if you need a token with data filled via UI**
-
-* UI Forms (New card, Cards list, Selected card)
-* Filling in card information using the camera or NFC
-* CardInfoProvider (provides visual information about a card by card number)
-* KeyProvider (provides a key to encrypt the token)
-* Google Pay
-
 ## SDK Payment
 
 **Uses if you need whole cycle of payment**
